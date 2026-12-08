@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Card</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .card {
+            width: 900px;
+            margin: auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+            display: flex;
+        }
+        .left {
+            width: 220px;
+            background: #0d8a61;
+            color: #fff;
+            text-align: center;
+            padding: 25px 15px;
+            border-radius: 8px 0 0 8px;
+        }
+        .left img {
+            width: 140px;
+            height: 170px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .left h3 {
+            margin: 10px 0;
+            font-weight: normal;
+        }
+        .left p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+        .right {
+            flex: 1;
+            padding: 30px;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+        hr {
+            width: 180px;
+            margin-bottom: 20px;
+        }
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        .box {
+            width: 45%;
+        }
+        .box h4 {
+            margin-bottom: 10px;
+        }
+        .social img {
+            width: 35px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="left">
+            <img src="SHRISTI.jpeg" alt="photo" />
+            <h3>SHRISTI THAPA</h3>
+            <p>Student</p>
+            <p>NCIT</p>
+        </div>
+
+        <div class="right">
+            <h2>Information</h2>
+            <hr />
+            
+            <div class="row">
+                <div class="box">
+                    <h4>Email</h4>
+                    <p>shristi.241521@ncit.edu.np</p>
+                </div>
+                
+                <div class="box">
+                    <h4>Phone</h4>
+                    <p>9888000088</p>
+                </div>
+            </div>
+
+            <h2>Subjects</h2>
+            <hr />
+            <div class="row">
+                <div class="box">
+                    <h4>Recent</h4>
+                    <p>Web Technology</p>
+                </div>
+             <div class="box">
+                    <h4>Most viewed</h4>
+                    <p>abcd.app</p>
+                </div>
+            </div>
+            <h3>Connect here</h3>
+            <br />
+
+            <div class="social">
+                <img src="facebook-logo.png" />
+                <img src="insta-logo.webp" />
+                <img src="youtubelogo.webp" />
+            </div>
+        </div>
+    </div>
+</body>
+</html>
